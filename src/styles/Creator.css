@@ -1,0 +1,31 @@
+
+.creator {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-top: 0.1rem solid #2f415b;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+}
+
+.creator img {
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0.1rem solid white;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.creator p {
+  color: #8bacda;
+  font-size: 1.4rem;
+}
+
+.creator span {
+  color: white;
+  cursor: pointer;
+}
+
+.creator span:hover {
+  color: #00fff7;
+}

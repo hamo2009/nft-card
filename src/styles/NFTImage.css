@@ -1,0 +1,36 @@
+
+.nft-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 0.8rem;
+  cursor: pointer;
+}
+
+.nft-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.nft-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 255, 247, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.nft-image:hover .nft-image-overlay {
+  opacity: 1;
+}
+
+.nft-image-overlay span {
+  color: white;
+  font-size: 4rem;
+}

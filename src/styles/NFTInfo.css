@@ -1,0 +1,41 @@
+
+.nft-info {
+  margin-top: 2.2rem;
+}
+
+.nft-info h2 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nft-info h2:hover {
+  color: #00fff7;
+}
+
+.nft-description {
+  color: #8bacda;
+  font-size: 1.6rem;
+  line-height: 1.6;
+  margin-top: 1.5rem;
+}
+
+.nft-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.nft-price {
+  color: #00fff7;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.nft-time {
+  color: #8bacda;
+  font-size: 1.4rem;
+}
